@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskVoice — Support</title>
+<meta name="description" content="Support and help for TaskVoice, the voice-first AI task manager.">
+<style>
+  :root {
+    --accent: #534AB7;
+    --accent-soft: #EEEDFE;
+    --ink: #1a1a22;
+    --muted: #6b6b76;
+    --line: #e7e7ee;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    background: linear-gradient(160deg, var(--accent) 0%, #6f67d6 100%);
+    color: #fff;
+    padding: 56px 0 48px;
+    text-align: center;
+  }
+  .logo {
+    width: 64px; height: 64px; border-radius: 16px;
+    background: rgba(255,255,255,0.16);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 32px; margin-bottom: 16px;
+  }
+  header h1 { margin: 0 0 6px; font-size: 32px; letter-spacing: -0.02em; }
+  header p { margin: 0; opacity: 0.9; font-size: 17px; }
+
+  main { padding: 44px 0 20px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em;
+       color: var(--muted); margin: 40px 0 14px; }
+
+  .card {
+    border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px 22px; margin: 0 0 24px;
+  }
+  .contact-email {
+    display: inline-block; font-weight: 600; color: var(--accent);
+    text-decoration: none;
+  }
+  .contact-email:hover { text-decoration: underline; }
+
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 14px 2px;
+  }
+  details:last-child { border-bottom: none; }
+  summary {
+    cursor: pointer; font-weight: 600; font-size: 16px;
+    list-style: none; display: flex; justify-content: space-between; align-items: center;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--accent); font-size: 22px; font-weight: 400; }
+  details[open] summary::after { content: "–"; }
+  details p { margin: 10px 0 2px; color: var(--muted); }
+  details a { color: var(--accent); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 48px; margin-top: 32px;
+    color: var(--muted); font-size: 14px; text-align: center;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="logo">✦</div>
+      <h1>TaskVoice Support</h1>
+      <p>Speak it. It's on your list.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2>Contact</h2>
+    <div class="card">
+      <p style="margin-top:0">
+        Need a hand or have feedback? Email us and we'll get back to you,
+        usually within 1–2 business days.
+      </p>
+      <!-- TODO: replace with your real support address -->
+      <a class="contact-email" href="mailto:apps@chanteljohnson.dev">apps@chanteljohnson.dev</a>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+    <div class="card" style="padding-top:6px; padding-bottom:6px;">
+      <details open>
+        <summary>How does voice capture work?</summary>
+        <p>
+          Tap the microphone and say your task naturally — for example,
+          "remind me to email Sam about the budget tomorrow at 2." TaskVoice uses
+          AI to turn it into a task with a title, time, priority, and category,
+          then shows it to you to confirm before saving.
+        </p>
+      </details>
+
+      <details>
+        <summary>TaskVoice can't hear me / the mic isn't working</summary>
+        <p>
+          TaskVoice needs microphone and speech-recognition access. Open the
+          iOS <strong>Settings</strong> app → <strong>TaskVoice</strong>, and make
+          sure both <strong>Microphone</strong> and <strong>Speech Recognition</strong>
+          are turned on. You can also replay the intro from
+          <strong>Settings → Voice → "Show voice intro again."</strong>
+        </p>
+      </details>
+
+      <details>
+        <summary>Do my tasks sync across devices?</summary>
+        <p>
+          Yes. When you're signed in, your tasks sync automatically across your
+          devices. Changes are saved offline and pushed the next time you're
+          online. You can check status under <strong>Settings → Sync</strong>.
+        </p>
+      </details>
+
+      <details>
+        <summary>What's included in TaskVoice Premium?</summary>
+        <p>
+          Premium unlocks unlimited AI voice capture and day planning, calendar
+          sync, multi-task capture (say several to-dos at once), custom working
+          hours for the planner, and accent themes. It's an auto-renewing
+          subscription, available monthly or annually.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I manage or cancel my subscription?</summary>
+        <p>
+          Subscriptions are billed through your Apple Account. To view, change, or
+          cancel, open the iOS <strong>Settings</strong> app, tap your name →
+          <strong>Subscriptions</strong>, choose <strong>TaskVoice</strong>, then
+          manage it there. Apple also documents this at
+          <a href="https://support.apple.com/HT202039">support.apple.com/HT202039</a>.
+          Cancelling stops future renewals; your Premium features stay active until
+          the end of the current period.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I restore a purchase?</summary>
+        <p>
+          Open the Premium screen in TaskVoice and tap <strong>Restore
+          purchases</strong>. Make sure you're signed in to the same Apple Account
+          you used to subscribe.
+        </p>
+      </details>
+
+      <details>
+        <summary>What happens to my data and privacy?</summary>
+        <p>
+          Your account and tasks are stored securely so they can sync across your
+          devices. To create tasks, the words you speak are sent to our AI provider
+          for processing. We don't track you across other apps. See our
+          <!-- TODO: replace with your real privacy policy URL -->
+          <a href="../privacy/">Privacy Policy</a> for full details.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I delete my account?</summary>
+        <p>
+          Open <strong>Settings → Delete account</strong> in the app. This
+          permanently removes your account and all of your tasks across every
+          device and can't be undone.
+        </p>
+      </details>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <!-- TODO: fill in your links -->
+    <p>
+      TaskVoice &nbsp;·&nbsp;
+      <a href="../privacy/">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="mailto:apps@chanteljohnson.dev">Contact</a>
+    </p>
+    <p>© <span id="year"></span> TaskVoice. All rights reserved.</p>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
